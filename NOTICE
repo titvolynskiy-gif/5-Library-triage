@@ -1,0 +1,39 @@
+This project uses data and metadata from third parties.
+
+Therapeutics Data Commons (TDC)
+-------------------------------
+ADMET endpoint files are downloaded directly from Harvard Dataverse
+(https://doi.org/10.7910/DVN/21LKWG). The mapping from dataset name to
+Dataverse file ID was taken from PyTDC 1.1.15 (tdc/metadata.py), MIT licensed,
+https://github.com/mims-harvard/TDC. PyTDC itself is not a runtime dependency.
+
+  Huang, Fu, Gao, et al. Therapeutics Data Commons: Machine Learning Datasets
+  and Tasks for Drug Discovery and Development. NeurIPS 2021.
+  Huang, Fu, Gao, et al. Artificial intelligence foundation for therapeutic
+  science. Nature Chemical Biology, 2022.
+
+Individual datasets carry their own citations; see the TDC website for the
+original publication behind each endpoint (AqSolDB, Karim et al. hERG,
+Veith et al. CYP, Zhu et al. LD50, Wang et al. Caco-2, AstraZeneca
+lipophilicity, Ames).
+
+ChEMBL
+------
+Approved-drug structures are retrieved from the ChEMBL API
+(https://www.ebi.ac.uk/chembl/). ChEMBL data is released under CC BY-SA 3.0.
+
+  Zdrazil et al. The ChEMBL Database in 2023. Nucleic Acids Research, 2024.
+
+RDKit
+-----
+Structural alert catalogs (PAINS, Brenk, NIH, ZINC, ChEMBL filter sets) and
+the SA_Score contribution are distributed with RDKit under the BSD 3-clause
+license.
+
+  Baell & Holloway. New Substructure Filters for Removal of Pan Assay
+  Interference Compounds (PAINS). J Med Chem 53 (2010) 2719-2740.
+  Brenk et al. Lessons Learnt from Assembling Screening Libraries for Drug
+  Discovery for Neglected Diseases. ChemMedChem 3 (2008) 435-444.
+  Ertl & Schuffenhauer. Estimation of synthetic accessibility score of
+  drug-like molecules based on molecular complexity and fragment
+  contributions. J Cheminform 1 (2009) 8.
